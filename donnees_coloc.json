@@ -1,5 +1,5 @@
 {
- "source": "2026-12-02T02:11:42+01:00",
+ "source": "2026-12-03T02:36:29+01:00",
  "from": "2026-11-02",
  "to": "2027-05-02",
  "people": [
@@ -444,9 +444,25 @@
    "date": "2026-12-06",
    "dur": 540,
    "end": "18:00",
+   "poste": "Int dim/férié MED  9h-18h",
+   "start": "09:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2026-12-06",
+   "dur": 540,
+   "end": "18:00",
    "poste": "Internes WE 9h-18h CHIR",
    "start": "09:00",
    "who": "Pierre"
+  },
+  {
+   "date": "2026-12-06",
+   "dur": 360,
+   "end": "00:00",
+   "poste": "Int dim/férié MED 18h-00h",
+   "start": "18:00",
+   "who": "Jeanne"
   },
   {
    "date": "2026-12-06",
