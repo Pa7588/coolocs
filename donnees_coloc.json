@@ -1,5 +1,5 @@
 {
- "source": "2026-12-04T04:53:46+01:00",
+ "source": "2026-12-04T15:19:54+01:00",
  "from": "2026-11-02",
  "to": "2027-05-02",
  "people": [
@@ -1193,6 +1193,158 @@
    "who": "Pierre"
   },
   {
+   "date": "2027-02-01",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-01",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-02",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-02",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-02",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-03",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-04",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-04",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-04",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-05",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-08",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-08",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-08",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-09",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-09",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-10",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-10",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-12",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-12",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
    "date": "2027-02-13",
    "dur": 570,
    "end": "18:00",
@@ -1217,6 +1369,70 @@
    "who": "Pierre"
   },
   {
+   "date": "2027-02-15",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-15",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-16",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-17",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-18",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-18",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-19",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-19",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
    "date": "2027-02-20",
    "dur": 570,
    "end": "18:00",
@@ -1231,6 +1447,86 @@
    "poste": "Interne samedi MED 18h-00",
    "start": "18:00",
    "who": "Pierre"
+  },
+  {
+   "date": "2027-02-22",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-22",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-22",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-23",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-23",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-24",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-24",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-02-25",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-02-25",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-02-26",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
   },
   {
    "date": "2027-02-27",
@@ -1257,6 +1553,86 @@
    "who": "Jeanne"
   },
   {
+   "date": "2027-03-01",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-02",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-02",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-03",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-03",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-03",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-04",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-04",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-05",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-05",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
    "date": "2027-03-06",
    "dur": 270,
    "end": "13:00",
@@ -1279,6 +1655,70 @@
    "poste": "Int dim/férié MED 18h-00h",
    "start": "18:00",
    "who": "Pierre"
+  },
+  {
+   "date": "2027-03-08",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-08",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-09",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-10",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-10",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-10",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-12",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-12",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Théo"
   },
   {
    "date": "2027-03-13",
@@ -1319,6 +1759,158 @@
    "poste": "Int dim/férié MED 18h-00h",
    "start": "18:00",
    "who": "Théo"
+  },
+  {
+   "date": "2027-03-15",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-15",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-16",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-16",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-17",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-18",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-18",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-18",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-19",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-19",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-22",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-22",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-23",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-23",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-24",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-24",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-25",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-26",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-03-26",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
   },
   {
    "date": "2027-03-27",
@@ -1401,12 +1993,164 @@
    "who": "Pierre"
   },
   {
+   "date": "2027-03-30",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-03-30",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-31",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-03-31",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-01",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-01",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-02",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-02",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Théo"
+  },
+  {
    "date": "2027-04-03",
    "dur": 1200,
    "end": "09:00",
    "poste": "Internes Garde chir 13h-9h",
    "start": "13:00",
    "who": "Théo"
+  },
+  {
+   "date": "2027-04-05",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-05",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-05",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-06",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-06",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-07",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-07",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde UA",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-07",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-08",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-09",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-09",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Pierre"
   },
   {
    "date": "2027-04-10",
@@ -1433,6 +2177,110 @@
    "who": "Jeanne"
   },
   {
+   "date": "2027-04-12",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-12",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-12",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-13",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-13",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-14",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-14",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-14",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-15",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-15",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-15",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-16",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-16",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
    "date": "2027-04-17",
    "dur": 270,
    "end": "13:00",
@@ -1454,6 +2302,126 @@
    "end": "00:00",
    "poste": "Internes WE 18h-00 CHIR",
    "start": "18:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-19",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-19",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-20",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30 CHIR",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-21",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h MED",
+   "start": "13:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-23",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-26",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-26",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-26",
+   "dur": 840,
+   "end": "08:00",
+   "poste": "Internes Garde 18h-8h",
+   "start": "18:00",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-27",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-28",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-28",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Pierre"
+  },
+  {
+   "date": "2027-04-28",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Théo"
+  },
+  {
+   "date": "2027-04-29",
+   "dur": 600,
+   "end": "18:30",
+   "poste": "Internes 8h30-18h30",
+   "start": "08:30",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-30",
+   "dur": 480,
+   "end": "21:00",
+   "poste": "Internes 13h-21h CHIR",
+   "start": "13:00",
+   "who": "Jeanne"
+  },
+  {
+   "date": "2027-04-30",
+   "dur": 480,
+   "end": "00:00",
+   "poste": "Internes 16h-00h",
+   "start": "16:00",
    "who": "Théo"
   },
   {
