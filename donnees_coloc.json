@@ -1,5 +1,5 @@
 {
- "source": "2026-12-05T06:59:21+01:00",
+ "source": "2026-12-05T16:29:03+01:00",
  "from": "2026-11-02",
  "to": "2027-05-02",
  "people": [
@@ -543,6 +543,14 @@
    "poste": "Internes samedi 8h30-13h",
    "start": "08:30",
    "who": "Théo"
+  },
+  {
+   "date": "2026-12-12",
+   "dur": 1200,
+   "end": "09:00",
+   "poste": "Internes Garde chir 13h-9h",
+   "start": "13:00",
+   "who": "Pierre"
   },
   {
    "date": "2026-12-12",
