@@ -1,5 +1,5 @@
 {
- "source": "2026-12-14T01:31:30+01:00",
+ "source": "2026-12-14T19:31:36+01:00",
  "from": "2026-11-02",
  "to": "2027-05-02",
  "people": [
@@ -588,17 +588,17 @@
    "date": "2026-12-14",
    "dur": 840,
    "end": "08:00",
-   "poste": "Internes Garde UA",
+   "poste": "Internes Garde 18h-8h",
    "start": "18:00",
-   "who": "Pierre"
+   "who": "Jeanne"
   },
   {
    "date": "2026-12-14",
    "dur": 840,
    "end": "08:00",
-   "poste": "Internes Garde 18h-8h",
+   "poste": "Internes Garde UA",
    "start": "18:00",
-   "who": "Théo"
+   "who": "Pierre"
   },
   {
    "date": "2026-12-16",
